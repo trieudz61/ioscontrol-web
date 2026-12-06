@@ -10,6 +10,6 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
 Icon: https://ioscontrol.com/repo/icon.png
 Filename: debs/com.trieudz.ioscontrol_1.7.5_iphoneos-arm64.deb
-Size: 15328296
+Size: 15328494
 Installed-Size: 14700
-SHA256: 242dfba939c7fb26ed728452112a438f95c40bb7974603de2509febe96f70c6e
+SHA256: 39293822d22db0d9f786cc68392da6e77516f0efc33acb12d41cf7b316e8b8bf
